@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yayasan Zeeda | SDG 1 Tiada Kemiskinan</title>
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">
+            <img src="images/logo.jpg" alt="Yayasan Zeeda Logo">
+        </div>
+
+        <div class="menu-toggle" id="mobile-menu">
+            <i class="fas fa-bars"></i>
+        </div>
+        
+        <ul class="nav-links">
+            <li><a href="#home" class="active">Laman Utama</a></li>
+            <li><a href="#about">Tentang Kami</a></li> 
+            <li><a href="#programs">Program & Galeri</a></li>
+            <li><a href="#contact">Jadi Sukarelawan Kami</a></li>
+        </ul>
+    </nav>
+
+    <section id="home">
+        <header class="hero-section">
+            <div class="hero-image-wrapper"></div>
+            <img src="images/heroimage.jpg" alt="Zeeda Foundation charity activities collage in Malaysia" class="hero-banner-image">
+    
+            <div class="hero-buttons-container">
+                <a href="#donate" class="btn btn-primary">Mahu Menderma</a>
+                <a href="#contact" class="btn btn-secondary">Dapatkan Bantuan</a>
+            </div>
+        </header>
+
+        <section id="donate" class="donation-section">
+            <div class="container">
+                <div class="gif-container">
+            <img src="images/E_GIF_01.gif" alt="Donation Animation" class="tracker-gif">
+            <img src="images/1_SDG_MakeEveryDayCount_Gifs_GDU.gif" alt="Donation Animation" class="tracker-gif">
+        </div>
+                <h2>Jejak Sumbangan Kepada Yayasan Zeeda Secara Langsung</h2>
+                
+                <div class="tracker-card">
+                    <p>Sasaran: RM <span id="targetAmount">150000</span></p>
+
+                    <div class="progress-bar-bg">
+                        <div id="myProgressBar" class="progress-bar-fill" style="width: 0%;">0%</div>
+                    </div>
+
+                    <p class="amount-raised">
+                        Jumlah Dana Terkumpul: RM <span id="currentAmount">32500</span>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section-bg">
+            <div class="container" style="max-width: 900px;">
+                <h2 style="text-align: center; color: #333; margin-bottom: 20px;">Mengenai Yayasan Zeeda</h2>
+                
+                <div class="about-content">
+                    <p class="about-text">
+                        <strong>Yayasan Zeeda</strong> merupakan sebuah organisasi kebajikan yang berdedikasi dalam memperkasakan komuniti melalui kerja-kerja sosial dan kemanusiaan. Ditubuhkan sejak tahun <strong>2009</strong>, kami telah berkhidmat lebih 15 tahun di peringkat nasional dan antarabangsa.
+                    </p>
+
+                    <div class="founder-highlight">
+                        <h3>Diasaskan oleh Puan Zeeda Aziz</h3>
+                        <p>
+                            Seorang wanita waja dan pemandiri kanser (<em>cancer survivor</em>) yang mempunyai semangat luar biasa. Pengalaman peribadi beliau telah menjadi inspirasi utama penubuhan yayasan ini untuk membantu mereka yang senasib dan golongan yang kurang bernasib baik untuk bangkit semula.
+                        </p>
+                    </div>
+
+                    <p style="margin-top: 20px; color: #555;">
+                        <strong>Visi Kami:</strong> Membina sebuah komuniti yang berdaya tahan (<em>resilient</em>), berpendidikan, dan sejahtera, berpandukan semangat kasih sayang tanpa sempadan.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <div class="news-section">
+            <div class="container">
+                <h2>Berita Terkini</h2>
+                <div class="news-grid">
+                    <article class="news-card">
+                        <img src="images/bantuanNS.jpg" alt="Volunteers distributing food packs">
+                        <h3>Bantuan Makanan Komuniti</h3>
+                        <p>Kami telah mengedarkan 500 kotak bantuan makanan kepada keluarga miskin di daerah Mantin, Negeri Sembilan.</p>
+                    </article>
+                    <article class="news-card">
+                        <img src="images/rumah.jpg" alt="Construction of a low-cost house">
+                        <h3>Bantuan Pembinaan Rumah</h3>
+                        <p>Pembinaan rumah kos rendah telahpun dimulakan di Sekinchan, Selangor.</p>
+                    </article>
+                    <article class="news-card">
+                        <img src="images/education.jpg" alt="Students receiving educational aid">
+                        <h3>Pelancaran Tabung Pendidikan</h3>
+                        <p>Bantuan pendidikan kini tersedia untuk pelajar sekolah dan penuntut universiti berstatus miskin dan asnaf.</p>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="programs" class="programs-section">
+        <div class="page-header-plain">
+            <h2>Galeri Usaha</h2>
+            <p>Saksikan para sukarelawan kami di lapangan.</p>
+        </div>
+
+        <div class="gallery-wrapper">
+            <button id="prevBtn" class="nav-btn"><i class="fas fa-chevron-left"></i></button>
+            <button id="nextBtn" class="nav-btn"><i class="fas fa-chevron-right"></i></button>
+
+            <div class="carousel-container">
+                <div class="carousel-slide" id="slider">
+                    <img src="images/toys.jpg" alt="Girl receiving toys">
+                    <img src="images/foodbank.jpg" alt="Food Bank">
+                    <img src="images/education.jpg" alt="Education">
+                    <img src="images/bantuan perubatan.jpgg" alt="Medical Aid">
+                    <img src="images/bantuanmakanan1.jpg" alt="Housing">
+                </div>
+            </div>
+        </div>
+
+        <div class="container" style="margin-top: 50px;">
+            <h3 style="text-align: center; margin-bottom: 10px;">Teras Utama Kami</h3>
+            <p style="text-align: center; color: #666; margin-bottom: 30px;">
+                Empat fokus utama Yayasan Zeeda untuk membantu komuniti.
+            </p>
+        
+            <div class="program-grid">
+                <div class="program-card">
+                    <div class="program-icon"><i class="fas fa-utensils"></i></div>
+                    <h4>Bantuan Makanan</h4>
+                    <p>Agihan bakul makanan asas (beras, gula, minyak) untuk keluarga miskin setiap bulan.</p>
+                </div>
+                <div class="program-card">
+                    <div class="program-icon"><i class="fas fa-heartbeat"></i></div>
+                    <h4>Bantuan Perubatan</h4>
+                    <p>Subsidi kos rawatan klinik, ubat-ubatan, dan peralatan kesihatan warga emas.</p>
+                </div>
+                <div class="program-card">
+                    <div class="program-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <h4>Bantuan Pendidikan</h4>
+                    <p>Kelas bimbingan percuma, tajaan yuran sekolah, dan set kelengkapan sekolah.</p>
+                </div>
+                <div class="program-card">
+                    <div class="program-icon"><i class="fas fa-hands-helping"></i></div>
+                    <h4>Bantuan Kecemasan</h4>
+                    <p>Tabung segera untuk mangsa banjir, kebakaran, dan bencana alam di Malaysia.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="page-header-plain">
+            <h2>Sertai Kami dan Perangi Kemiskinan Tegar</h2>
+        </div>
+
+        <div class="forms-container">
+            <div class="form-box assistance-form">
+                <h3>Memohon Bantuan</h3>
+                <form id="formBantuan">
+                    <label for="bantuan_nama">Nama Penuh</label>
+                    <input type="text" id="bantuan_nama" placeholder="Your Name" required>
+                    
+                    <label for="bantuan_gaji">Pendapatan Isi Rumah (Bulanan)</label>
+                    <input type="number" id="bantuan_gaji" placeholder="RM" required>
+                    
+                    <label for="statusBantuan">Penerima Bantuan Kerajaan</label>
+                    <select id="statusBantuan" name="status_bantuan" onchange="toggleBantuanList()" required>
+                        <option value="" disabled selected>Sila pilih...</option>
+                        <option value="ya">Ya</option>
+                        <option value="tidak">Tidak</option>
+                    </select>
+
+                    <div id="senaraiBantuan" class="checkbox-container">
+                        <p style="margin-top: 0; margin-bottom: 10px; font-weight: bold; color: #333;">Sila tandakan sumber bantuan:</p>
+                        <label class="checkbox-item"><input type="checkbox" name="sumber[]" value="NGO"><span>NGO</span></label>
+                        <label class="checkbox-item"><input type="checkbox" name="sumber[]" value="Baitulmal"><span>Baitulmal</span></label>
+                        <label class="checkbox-item"><input type="checkbox" name="sumber[]" value="JKM"><span>JKM</span></label>
+                        <label class="checkbox-item"><input type="checkbox" name="sumber[]" value="Zakat"><span>Zakat</span></label>
+                        <label class="checkbox-item"><input type="checkbox" name="sumber[]" value="Lain-lain"><span>Lain-lain</span></label>
+                    </div>
+                    
+                    <label for="bantuan_sebab">Kenapa Anda Perlukan Bantuan</label>
+                    <textarea id="bantuan_sebab" rows="4" placeholder="Jelaskan keadaan anda..."></textarea>
+                    
+                    <label for="bantuan_phone">Nombor Telefon (ada WhatsApp)</label>
+                    <input type="tel" id="bantuan_phone" placeholder="012-3456789" pattern="[0-9]{3}-[0-9]{7,8}" required>
+                    
+                    <button type="submit" class="btn btn-secondary">Hantar Permohonan</button>
+                    
+                    <div style="margin-top: 10px;">
+                        <p>Tak pandai isi borang? Anda boleh WhatsApp kami:</p>
+                        <a href="https://wa.me/60123456789" class="btn" style="background-color: #25D366; color: white;">Chat WhatsApp</a>
+                    </div>
+                </form>
+            </div>
+
+            <div class="form-box volunteer-form">
+                <h3>Jadilah Sukarelawan Kami</h3>
+                <form>
+                    <label for="vol_nama">Nama Penuh</label>
+                    <input type="text" id="vol_nama" placeholder="Your Name" required>
+                    
+                    <label for="vol_email">Alamat Email</label>
+                    <input type="email" id="vol_email" placeholder="email@example.com" required>
+                    
+                    <label for="vol_phone">Nombor Telefon</label>
+                    <input type="tel" id="vol_phone" placeholder="012 3456789" required>
+                    
+                    <label for="vol_state">Negeri</label>
+                    <input type="text" id="vol_state" placeholder="Kedah" required>
+                    
+                    <label for="vol_skill">Kemahiran / Minat</label>
+                    <select id="vol_skill">
+                        <option>Mengajar</option>
+                        <option>Logistik / Pembungkusan</option>
+                        <option>Kutipan Dana</option>
+                        <option>Pembinaan Web</option>
+                    </select>
+                    
+                    <button type="submit" class="btn btn-primary">Daftar</button>
+                </form>
+            </div>
+
+            <div class="form-box check-status-form">
+                <h3>Semakan Bantuan Pemohon</h3>
+                <p style="font-size: 0.9rem; color: #666; margin-bottom: 15px;">
+                    Semak status permohonan atau rekod bantuan terdahulu (Untuk Kegunaan NGO & Awam).
+                </p>
+                <form id="formSemakan">
+                    <label for="check_nama">Nama Penuh</label>
+                    <input type="text" id="check_nama" placeholder="Nama Penuh Pemohon" required>
+                    
+                    <label for="check_ic">Nombor Kad Pengenalan</label>
+                    <input type="text" id="check_ic" placeholder="Contoh: 880101-01-5678" required>
+                    
+                    <label for="check_phone">Nombor Telefon</label>
+                    <input type="tel" id="check_phone" placeholder="012-3456789" pattern="[0-9]{3}-[0-9]{7,8}" required>
+                    
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Semak Status</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-logo-container">
+            <img src="images/logo.jpg" alt="Yayasan Zeeda Logo" class="footer-logo">
+            
+            <img src="images/E_PRINT_01.jpg" alt="SDG 1 No Poverty" class="footer-logo">
+            <img src="images/E_SDG_logo_horizontal_Transparent_WEB.png" alt="SDG 1 No Poverty" class="footer-logo">
+        </div>
+    
+        <p>&copy; 2025 Yayasan Zeeda is Committed to SDG 1.</p>
+        <div class="social-links">
+            <a href="#">Facebook</a> | <a href="#">Twitter</a> | <a href="#">Instagram</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
